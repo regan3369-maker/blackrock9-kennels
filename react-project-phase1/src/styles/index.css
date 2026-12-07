@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { background: #050505; scroll-behavior: smooth; }
+body { @apply bg-ink text-white font-body antialiased; padding-bottom: env(safe-area-inset-bottom); }
+h1, h2, h3 { @apply font-display; }
+
+@layer components {
+  .glass { @apply rounded-2xl border border-gold/30 bg-white/5 backdrop-blur-xl shadow-glow; }
+  .btn-gold { @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-gold to-champagne px-6 py-3 font-semibold text-ink transition hover:shadow-glow disabled:opacity-50; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold/60 px-6 py-3 font-semibold text-champagne transition hover:bg-gold/10; }
+  .input { @apply w-full rounded-xl border border-gold/20 bg-ink2 px-4 py-3 text-white outline-none focus:border-gold; }
+  .label { @apply mb-1 block text-sm text-champagne/80; }
+}
